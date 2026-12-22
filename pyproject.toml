@@ -1,0 +1,20 @@
+[project]
+name = "privacy-preserving-digital-twin"
+version = "1.0.0"
+description = "Hybrid privacy-preserving digital twin framework for smart cities combining differential privacy, federated learning, and SMPC."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = [
+  "differential-privacy",
+  "federated-learning",
+  "smpc",
+  "digital-twin",
+  "smart-cities",
+  "privacy-preserving-ml",
+]
+
+[project.urls]
+Homepage = "https://github.com/whitey111-stack/research1"
+Repository = "https://github.com/whitey111-stack/research1"
+Issues = "https://github.com/whitey111-stack/research1/issues"
